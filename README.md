@@ -78,7 +78,7 @@ WHERE sale_date = '2022-11-05';
 
 2. **Write a SQL query to retrieve all transactions where the category is 'Clothing' and the quantity sold is more than 4 in the month of Nov-2022**:
 ```sql
-SSELECT * FROM retail_sales
+ SELECT * FROM retail_sales
    WHERE category ='Clothing' 
    AND 
    Quantity > 3
@@ -123,7 +123,7 @@ SELECT
 
 7. **Write a SQL query to calculate the average sale for each month. Find out best selling month in each year**:
 ```sql
-SSELECT * FROM
+ SELECT * FROM
   (
   SELECT 
   EXTRACT(YEAR from sale_date) as year,
